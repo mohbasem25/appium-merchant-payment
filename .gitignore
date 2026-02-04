@@ -1,0 +1,49 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+*.swp
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Test Reports
+reports/
+allure-results/
+allure-report/
+
+# Screenshots
+screenshots/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+out/
+
+# Dependencies
+node_modules/
+
+# Compiled
+*.class
+
+# Package Files
+*.tar.gz
+*.rar
+
+# App files (update path as needed)
+apps/*.apk
+apps/*.app
+apps/*.ipa

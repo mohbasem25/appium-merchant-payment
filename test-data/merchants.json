@@ -1,0 +1,75 @@
+{
+    "merchants": {
+        "valid_merchant": {
+            "phone": "01012345678",
+            "email": "merchant@test.com",
+            "password": "Test@123456",
+            "merchantId": "MRC001",
+            "merchantName": "Test Merchant Store",
+            "businessType": "Retail"
+        },
+        "otp_required_merchant": {
+            "phone": "01087654321",
+            "email": "otp.merchant@test.com",
+            "password": "OtpTest@123",
+            "merchantId": "MRC002",
+            "merchantName": "OTP Test Merchant",
+            "businessType": "Food & Beverage"
+        },
+        "inactive_merchant": {
+            "phone": "01099999999",
+            "email": "inactive@test.com",
+            "password": "Inactive@123",
+            "merchantId": "MRC003",
+            "merchantName": "Inactive Merchant",
+            "businessType": "Services",
+            "status": "inactive"
+        }
+    },
+    "testCards": {
+        "visa_success": {
+            "number": "4111111111111111",
+            "expiry": "12/25",
+            "cvv": "123",
+            "name": "Test Cardholder",
+            "type": "Visa"
+        },
+        "mastercard_success": {
+            "number": "5500000000000004",
+            "expiry": "12/25",
+            "cvv": "123",
+            "name": "Test Cardholder",
+            "type": "Mastercard"
+        },
+        "visa_declined": {
+            "number": "4000000000000002",
+            "expiry": "12/25",
+            "cvv": "123",
+            "name": "Declined Card",
+            "type": "Visa",
+            "expectedResult": "declined"
+        },
+        "visa_3ds": {
+            "number": "4000000000003220",
+            "expiry": "12/25",
+            "cvv": "123",
+            "name": "3DS Card",
+            "type": "Visa",
+            "requires3DS": true
+        },
+        "insufficient_funds": {
+            "number": "4000000000009995",
+            "expiry": "12/25",
+            "cvv": "123",
+            "name": "No Funds Card",
+            "type": "Visa",
+            "expectedResult": "insufficient_funds"
+        }
+    },
+    "testAmounts": {
+        "small": "10.00",
+        "medium": "100.00",
+        "large": "1000.00",
+        "exact": "99.99"
+    }
+}

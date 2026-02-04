@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Merchant Payment Automation Suite" parallel="false" verbose="2">
+
+    <listeners>
+        <listener class-name="com.merchant.automation.listeners.TestListener"/>
+        <listener class-name="com.merchant.automation.listeners.RetryListener"/>
+    </listeners>
+
+    <parameter name="platform" value="android"/>
+    <parameter name="environment" value="staging"/>
+
+    <!-- Single run: each class executed once, no duplicate group runs -->
+    <test name="All Tests (Single Pass)">
+        <classes>
+            <class name="com.merchant.automation.tests.AuthenticationTests"/>
+            <class name="com.merchant.automation.tests.DashboardTests"/>
+            <class name="com.merchant.automation.tests.QRPaymentTests"/>
+            <class name="com.merchant.automation.tests.CardPaymentTests"/>
+            <class name="com.merchant.automation.tests.PaymentLinkTests"/>
+            <class name="com.merchant.automation.tests.TransactionHistoryTests"/>
+            <class name="com.merchant.automation.tests.RefundVoidTests"/>
+            <class name="com.merchant.automation.tests.SettlementTests"/>
+            <class name="com.merchant.automation.tests.MerchantProfileTests"/>
+        </classes>
+    </test>
+
+</suite>
