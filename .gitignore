@@ -47,3 +47,5 @@ node_modules/
 apps/*.apk
 apps/*.app
 apps/*.ipa
+
+apps/xapk_extract/*.apk
